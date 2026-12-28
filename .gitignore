@@ -17,3 +17,14 @@ data/*
 
 generated/*
 !generated/.gitkeep
+
+# ChromaDB
+data/chroma_db/
+
+# Temporary tests
+test_vector_store.py
+test_vector_persistence.py
+
+# Temporary vector store tests
+/test_vector_store.py
+/test_vector_persistence.py
