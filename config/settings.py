@@ -34,3 +34,19 @@ CHROMA_COLLECTION_NAME = os.getenv(
 # Text processing configuration
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "1000"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "200"))
+
+# Groq LLM configuration
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+
+GROQ_MODEL = os.getenv(
+    "GROQ_MODEL",
+    "openai/gpt-oss-120b"
+)
+
+GROQ_TEMPERATURE = float(
+    os.getenv("GROQ_TEMPERATURE", "0.2")
+)
+
+GROQ_MAX_RETRIES = int(
+    os.getenv("GROQ_MAX_RETRIES", "2")
+)

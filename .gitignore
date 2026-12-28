@@ -28,3 +28,9 @@ test_vector_persistence.py
 # Temporary vector store tests
 /test_vector_store.py
 /test_vector_persistence.py
+
+# Temporary RAG and Groq tests
+/test_groq.py
+/test_retriever.py
+/test_rag_chain.py
+/test_empty_retrieval.py
