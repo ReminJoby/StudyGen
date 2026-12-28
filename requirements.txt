@@ -1,2 +1,5 @@
 streamlit==1.69.0
 python-dotenv==1.2.5
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+pypdf==7.4.2

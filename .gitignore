@@ -1,6 +1,10 @@
 .env
 .venv/
 venv/
+# Temporary PDF processing tests
+test_files/
+test_pdf_processing.py
+test_pdf_validation.py
 __pycache__/
 *.py[cod]
 .pytest_cache/
